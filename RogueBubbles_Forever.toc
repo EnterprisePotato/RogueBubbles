@@ -1,0 +1,7 @@
+## Interface: 16001
+## Title: RogueBubbles
+## Notes: Rogue Combo Point Display
+## Author: EnterprisePotato
+## Version: 1.0.0
+
+RogueBubbles.lua
