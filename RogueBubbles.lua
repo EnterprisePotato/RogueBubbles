@@ -16,9 +16,9 @@ local ICON_WIDTH  = 38
 local ICON_HEIGHT = 38
 local ICON_GAP    = 8
 
-local ACTIVE_COLOR   = { 0.44, 0.61, 0.47, 1 }
-local INACTIVE_COLOR = { 0.08, 0.11, 0.09, 1 }
-local BORDER_COLOR   = { 0.30, 0.35, 0.31, 1 }
+local ACTIVE_COLOR   = { 0.50, 0.68, 0.52, 1 } -- 활성: 밝은 세이지 그린
+local INACTIVE_COLOR = { 0.045, 0.065, 0.050, 1 } -- 비활성: 더 어두운 블랙 그린
+local BORDER_COLOR   = { 0.25, 0.31, 0.27, 1 } -- 테두리: 차분한 그레이 그린
 
 local points = {}
 
