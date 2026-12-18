@@ -11,8 +11,10 @@ local ADDON_NAME = ...
 --==================================================
 
 local MAX_POINTS = 5
-local ICON_SIZE = 38
-local ICON_GAP = 8
+
+local ICON_WIDTH  = 38
+local ICON_HEIGHT = 38
+local ICON_GAP    = 8
 
 local ACTIVE_COLOR   = { 0.44, 0.61, 0.47, 1 }
 local INACTIVE_COLOR = { 0.08, 0.11, 0.09, 1 }
@@ -27,8 +29,8 @@ local points = {}
 local frame = CreateFrame("Frame", "RogueBubblesFrame", UIParent)
 
 frame:SetSize(
-    MAX_POINTS * ICON_SIZE + (MAX_POINTS - 1) * ICON_GAP,
-    ICON_SIZE
+    MAX_POINTS * ICON_WIDTH + (MAX_POINTS - 1) * ICON_GAP,
+    ICON_HEIGHT
 )
 
 frame:SetPoint("CENTER", UIParent, "CENTER", 0, -235)
@@ -53,13 +55,13 @@ for i = 1, MAX_POINTS do
 
     local bubble = CreateFrame("Frame", nil, frame)
 
-    bubble:SetSize(ICON_SIZE, ICON_SIZE)
+    bubble:SetSize(ICON_WIDTH, ICON_HEIGHT)
 
     bubble:SetPoint(
         "LEFT",
         frame,
         "LEFT",
-        (i - 1) * (ICON_SIZE + ICON_GAP),
+        (i - 1) * (ICON_WIDTH + ICON_GAP),
         0
     )
 
